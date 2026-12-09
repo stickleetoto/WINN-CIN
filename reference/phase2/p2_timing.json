@@ -1,0 +1,326 @@
+[
+ {
+  "model": "T-signed-F1",
+  "n": 8,
+  "macs_per_cell": 60,
+  "ns_per_cell_step": 116.24921869568539,
+  "ns_per_mac": 1.937486978261423,
+  "state_floats_per_cell": 4,
+  "n_rule_params": 38
+ },
+ {
+  "model": "T-signed-F2",
+  "n": 8,
+  "macs_per_cell": 135,
+  "ns_per_cell_step": 127.44902342376463,
+  "ns_per_mac": 0.9440668401760343,
+  "state_floats_per_cell": 4,
+  "n_rule_params": 254
+ },
+ {
+  "model": "T-signed-F3",
+  "n": 8,
+  "macs_per_cell": 171,
+  "ns_per_cell_step": 129.25556642784386,
+  "ns_per_mac": 0.7558805054259875,
+  "state_floats_per_cell": 4,
+  "n_rule_params": 290
+ },
+ {
+  "model": "T-signed-R1",
+  "n": 8,
+  "macs_per_cell": 90,
+  "ns_per_cell_step": 108.56689449667556,
+  "ns_per_mac": 1.2062988277408395,
+  "state_floats_per_cell": 4,
+  "n_rule_params": 74
+ },
+ {
+  "model": "T-signed-R1-iso",
+  "n": 8,
+  "macs_per_cell": 90,
+  "ns_per_cell_step": 106.55927731306747,
+  "ns_per_mac": 1.1839919701451942,
+  "state_floats_per_cell": 4,
+  "n_rule_params": 6
+ },
+ {
+  "model": "T-signed-R2",
+  "n": 8,
+  "macs_per_cell": 390,
+  "ns_per_cell_step": 204.44296868760148,
+  "ns_per_mac": 0.5242127402246192,
+  "state_floats_per_cell": 4,
+  "n_rule_params": 938
+ },
+ {
+  "model": "T-dual-R1",
+  "n": 8,
+  "macs_per_cell": 168,
+  "ns_per_cell_step": 166.92939457385592,
+  "ns_per_mac": 0.9936273486539042,
+  "state_floats_per_cell": 7,
+  "n_rule_params": 149
+ },
+ {
+  "model": "Tstatic-signed",
+  "n": 8,
+  "macs_per_cell": 27,
+  "ns_per_cell_step": 64.70419924298199,
+  "ns_per_mac": 2.3964518238141475,
+  "state_floats_per_cell": 1,
+  "n_rule_params": 1
+ },
+ {
+  "model": "Tstateless-signed-M3",
+  "n": 8,
+  "macs_per_cell": 144,
+  "ns_per_cell_step": 130.4818360026161,
+  "ns_per_mac": 0.9061238611292785,
+  "state_floats_per_cell": 4,
+  "n_rule_params": 113
+ },
+ {
+  "model": "NCA-M4-H8",
+  "n": 8,
+  "macs_per_cell": 1328,
+  "ns_per_cell_step": 431.8177734496942,
+  "ns_per_mac": 0.32516398603139623,
+  "state_floats_per_cell": 4,
+  "n_rule_params": 1340
+ },
+ {
+  "model": "cNCA-M3-H8",
+  "n": 8,
+  "macs_per_cell": 1342,
+  "ns_per_cell_step": 433.69775388768517,
+  "ns_per_mac": 0.3231726929118369,
+  "state_floats_per_cell": 4,
+  "n_rule_params": 1340
+ },
+ {
+  "model": "CIN-F2",
+  "n": 8,
+  "macs_per_cell": 111,
+  "ns_per_cell_step": 89.44980471881081,
+  "ns_per_mac": 0.8058540965658632,
+  "state_floats_per_cell": 3,
+  "n_rule_params": 255
+ },
+ {
+  "model": "T-signed-F1",
+  "n": 16,
+  "macs_per_cell": 60,
+  "ns_per_cell_step": 112.61154785335847,
+  "ns_per_mac": 1.876859130889308,
+  "state_floats_per_cell": 4,
+  "n_rule_params": 38
+ },
+ {
+  "model": "T-signed-F2",
+  "n": 16,
+  "macs_per_cell": 135,
+  "ns_per_cell_step": 121.26972656067991,
+  "ns_per_mac": 0.8982942708198512,
+  "state_floats_per_cell": 4,
+  "n_rule_params": 254
+ },
+ {
+  "model": "T-signed-F3",
+  "n": 16,
+  "macs_per_cell": 171,
+  "ns_per_cell_step": 108.64227294460349,
+  "ns_per_mac": 0.6353349295006052,
+  "state_floats_per_cell": 4,
+  "n_rule_params": 290
+ },
+ {
+  "model": "T-signed-R1",
+  "n": 16,
+  "macs_per_cell": 90,
+  "ns_per_cell_step": 97.39252929685804,
+  "ns_per_mac": 1.0821392144095339,
+  "state_floats_per_cell": 4,
+  "n_rule_params": 74
+ },
+ {
+  "model": "T-signed-R1-iso",
+  "n": 16,
+  "macs_per_cell": 90,
+  "ns_per_cell_step": 88.56702881088196,
+  "ns_per_mac": 0.9840780978986885,
+  "state_floats_per_cell": 4,
+  "n_rule_params": 6
+ },
+ {
+  "model": "T-signed-R2",
+  "n": 16,
+  "macs_per_cell": 390,
+  "ns_per_cell_step": 136.0465209931938,
+  "ns_per_mac": 0.34883723331588157,
+  "state_floats_per_cell": 4,
+  "n_rule_params": 938
+ },
+ {
+  "model": "T-dual-R1",
+  "n": 16,
+  "macs_per_cell": 168,
+  "ns_per_cell_step": 121.81362304408694,
+  "ns_per_mac": 0.7250810895481365,
+  "state_floats_per_cell": 7,
+  "n_rule_params": 149
+ },
+ {
+  "model": "Tstatic-signed",
+  "n": 16,
+  "macs_per_cell": 27,
+  "ns_per_cell_step": 68.08439941830002,
+  "ns_per_mac": 2.521644422900001,
+  "state_floats_per_cell": 1,
+  "n_rule_params": 1
+ },
+ {
+  "model": "Tstateless-signed-M3",
+  "n": 16,
+  "macs_per_cell": 144,
+  "ns_per_cell_step": 126.39425048810438,
+  "ns_per_mac": 0.877737850611836,
+  "state_floats_per_cell": 4,
+  "n_rule_params": 113
+ },
+ {
+  "model": "NCA-M4-H8",
+  "n": 16,
+  "macs_per_cell": 1328,
+  "ns_per_cell_step": 450.6858398367619,
+  "ns_per_mac": 0.33937186734695923,
+  "state_floats_per_cell": 4,
+  "n_rule_params": 1340
+ },
+ {
+  "model": "cNCA-M3-H8",
+  "n": 16,
+  "macs_per_cell": 1342,
+  "ns_per_cell_step": 580.8312377952873,
+  "ns_per_mac": 0.43281016229157027,
+  "state_floats_per_cell": 4,
+  "n_rule_params": 1340
+ },
+ {
+  "model": "CIN-F2",
+  "n": 16,
+  "macs_per_cell": 111,
+  "ns_per_cell_step": 141.95622558554888,
+  "ns_per_mac": 1.278884915185125,
+  "state_floats_per_cell": 3,
+  "n_rule_params": 255
+ },
+ {
+  "model": "T-signed-F1",
+  "n": 32,
+  "macs_per_cell": 60,
+  "ns_per_cell_step": 79.98694152855367,
+  "ns_per_mac": 1.333115692142561,
+  "state_floats_per_cell": 4,
+  "n_rule_params": 38
+ },
+ {
+  "model": "T-signed-F2",
+  "n": 32,
+  "macs_per_cell": 135,
+  "ns_per_cell_step": 95.07938079911239,
+  "ns_per_mac": 0.7042917096230548,
+  "state_floats_per_cell": 4,
+  "n_rule_params": 254
+ },
+ {
+  "model": "T-signed-F3",
+  "n": 32,
+  "macs_per_cell": 171,
+  "ns_per_cell_step": 88.0282485959949,
+  "ns_per_mac": 0.5147850795087421,
+  "state_floats_per_cell": 4,
+  "n_rule_params": 290
+ },
+ {
+  "model": "T-signed-R1",
+  "n": 32,
+  "macs_per_cell": 90,
+  "ns_per_cell_step": 74.88496551605328,
+  "ns_per_mac": 0.832055172400592,
+  "state_floats_per_cell": 4,
+  "n_rule_params": 74
+ },
+ {
+  "model": "T-signed-R1-iso",
+  "n": 32,
+  "macs_per_cell": 90,
+  "ns_per_cell_step": 76.5280197143059,
+  "ns_per_mac": 0.8503113301589544,
+  "state_floats_per_cell": 4,
+  "n_rule_params": 6
+ },
+ {
+  "model": "T-signed-R2",
+  "n": 32,
+  "macs_per_cell": 390,
+  "ns_per_cell_step": 162.80919952482708,
+  "ns_per_mac": 0.41745948596109506,
+  "state_floats_per_cell": 4,
+  "n_rule_params": 938
+ },
+ {
+  "model": "T-dual-R1",
+  "n": 32,
+  "macs_per_cell": 168,
+  "ns_per_cell_step": 134.3016571050959,
+  "ns_per_mac": 0.7994146256255709,
+  "state_floats_per_cell": 7,
+  "n_rule_params": 149
+ },
+ {
+  "model": "Tstatic-signed",
+  "n": 32,
+  "macs_per_cell": 27,
+  "ns_per_cell_step": 51.85390014594837,
+  "ns_per_mac": 1.9205148202203102,
+  "state_floats_per_cell": 1,
+  "n_rule_params": 1
+ },
+ {
+  "model": "Tstateless-signed-M3",
+  "n": 32,
+  "macs_per_cell": 144,
+  "ns_per_cell_step": 99.1039184577991,
+  "ns_per_mac": 0.6882216559569382,
+  "state_floats_per_cell": 4,
+  "n_rule_params": 113
+ },
+ {
+  "model": "NCA-M4-H8",
+  "n": 32,
+  "macs_per_cell": 1328,
+  "ns_per_cell_step": 545.4225646975285,
+  "ns_per_mac": 0.41070976257344016,
+  "state_floats_per_cell": 4,
+  "n_rule_params": 1340
+ },
+ {
+  "model": "cNCA-M3-H8",
+  "n": 32,
+  "macs_per_cell": 1342,
+  "ns_per_cell_step": 605.5569137575212,
+  "ns_per_mac": 0.4512346600279592,
+  "state_floats_per_cell": 4,
+  "n_rule_params": 1340
+ },
+ {
+  "model": "CIN-F2",
+  "n": 32,
+  "macs_per_cell": 111,
+  "ns_per_cell_step": 104.02709960943835,
+  "ns_per_mac": 0.9371810775625077,
+  "state_floats_per_cell": 3,
+  "n_rule_params": 255
+ }
+]

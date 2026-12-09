@@ -1,0 +1,31 @@
+# Local credentials and user configuration
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+.ssh/
+.aws/
+credentials*
+*token.json
+# Local environments, build output and experiments
+.venv*/
+venv/
+__pycache__/
+.pytest_cache/
+.cache/
+*.pyc
+*.log
+tmp/
+local-data/
+data-local/
+external/
+runs/
+checkpoints/
+*.pt
+*.pth
+*.safetensors
+*.npz
+!reference/phase2/p2_params/*.npz
+*.zip

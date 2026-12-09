@@ -1,0 +1,44 @@
+{
+  "smoke": {
+    "grid": 4,
+    "batch": 4,
+    "updates": 2,
+    "horizon": 24
+  },
+  "search": {
+    "widths": [
+      8,
+      16
+    ],
+    "learning_rates": [
+      0.0003,
+      0.001,
+      0.003,
+      0.01,
+      0.03
+    ],
+    "updates": 10000,
+    "master_seed": 0,
+    "split_key_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "models": [
+      "cNCA",
+      "NCA",
+      "Tstateless",
+      "T",
+      "hand"
+    ],
+    "selection": "validation only; compare same training samples, update counts, wall time, uncertainty before final test"
+  },
+  "run_full": false
+}

@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/mnt/e/인공지능 개발/WINN-CIN/src/dynamics_check.py", line 82, in <module>
+    main()
+  File "/mnt/e/인공지능 개발/WINN-CIN/src/dynamics_check.py", line 69, in main
+    a, b = check_device("cpu"), check_device("cuda")
+                                ^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/e/인공지능 개발/WINN-CIN/src/dynamics_check.py", line 50, in check_device
+    assert first == 0 and masked == 0 and max(delta, drift, growth) < 2e-5
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

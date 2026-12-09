@@ -1,0 +1,13 @@
+{
+  "seed": 3060,
+  "dt_width": 8,
+  "lr": 0.001,
+  "updates": 6,
+  "batch": 4,
+  "train_steps": 4,
+  "eval_steps": [
+    2,
+    4,
+    8
+  ]
+}

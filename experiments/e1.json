@@ -1,0 +1,1065 @@
+{
+  "config": {
+    "seed": 3060,
+    "dt_width": 8,
+    "lr": 0.001,
+    "updates": 6,
+    "batch": 4,
+    "train_steps": 4,
+    "eval_steps": [
+      2,
+      4,
+      8
+    ]
+  },
+  "device": "NVIDIA GeForce RTX 3060",
+  "torch": "2.8.0+cu128",
+  "matmul_precision": "highest",
+  "cudnn_tf32": false,
+  "mazes": {
+    "oracle": {
+      "train": {
+        "count": 32,
+        "correct": 32,
+        "cpu_ms_per_instance": 0.2709629999984031,
+        "input_shape": [
+          32,
+          3,
+          24,
+          24
+        ],
+        "inputs_sha256": "570b9e9fe1e11969e5f788925db0fa55a95f53b58686b9d2b0822b11d8444d08"
+      },
+      "validation": {
+        "count": 8,
+        "correct": 8,
+        "cpu_ms_per_instance": 0.22417849999101236,
+        "input_shape": [
+          8,
+          3,
+          24,
+          24
+        ],
+        "inputs_sha256": "9271d69f397c1f58c4ec77cb1e9930a44c7fdd7043acce0b334ebb0d44b62e05"
+      },
+      "same_size": {
+        "count": 8,
+        "correct": 8,
+        "cpu_ms_per_instance": 0.2210928749946106,
+        "input_shape": [
+          8,
+          3,
+          24,
+          24
+        ],
+        "inputs_sha256": "c7381f7de66a581846ca95caddab58b6044bd05ecd24344f4190812c3321cab5"
+      },
+      "unseen_size": {
+        "count": 8,
+        "correct": 8,
+        "cpu_ms_per_instance": 0.8989374999828215,
+        "input_shape": [
+          8,
+          3,
+          72,
+          72
+        ],
+        "inputs_sha256": "9aab2a5c892abc6bb30496aa63d399c4d86666bcc85928911070beee31f12216"
+      }
+    },
+    "variants": {
+      "dt": {
+        "params": 7272,
+        "losses": [
+          0.6902351379394531,
+          0.6752115488052368,
+          0.6668927073478699,
+          0.6397276520729065,
+          0.6365433931350708,
+          0.6508496999740601
+        ],
+        "train_seconds": 1.4902114190001612,
+        "alpha": 0.0,
+        "results": {
+          "validation": [
+            {
+              "steps": 2,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                2.6865380000344885,
+                2.3781299998972827,
+                2.352203000100417
+              ],
+              "peak_increment_bytes": 1585152,
+              "base_allocated_bytes": 1644032
+            },
+            {
+              "steps": 4,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                4.02237100001912,
+                18.828179000138334,
+                11.265393000030599
+              ],
+              "peak_increment_bytes": 1658880,
+              "base_allocated_bytes": 1644032
+            },
+            {
+              "steps": 8,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                16.28001700009918,
+                11.692281000023286,
+                6.174899000143341
+              ],
+              "peak_increment_bytes": 1806336,
+              "base_allocated_bytes": 1644032
+            }
+          ],
+          "same_size": [
+            {
+              "steps": 2,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                3.050318000077823,
+                2.878074999898672,
+                2.325774000155434
+              ],
+              "peak_increment_bytes": 1585152,
+              "base_allocated_bytes": 1644032
+            },
+            {
+              "steps": 4,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                4.243070000029547,
+                13.841538000178844,
+                7.755443000178275
+              ],
+              "peak_increment_bytes": 1658880,
+              "base_allocated_bytes": 1644032
+            },
+            {
+              "steps": 8,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                8.416588000045522,
+                8.117976999983512,
+                17.23621600012848
+              ],
+              "peak_increment_bytes": 1806336,
+              "base_allocated_bytes": 1644032
+            }
+          ],
+          "unseen_size": [
+            {
+              "steps": 2,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                2.221440999846891,
+                2.3529059999418678,
+                2.1653569999671163
+              ],
+              "peak_increment_bytes": 14266368,
+              "base_allocated_bytes": 1644032
+            },
+            {
+              "steps": 4,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                3.4391020001294237,
+                3.456791000189696,
+                3.3808069999849977
+              ],
+              "peak_increment_bytes": 14929920,
+              "base_allocated_bytes": 1644032
+            },
+            {
+              "steps": 8,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                8.040485000037734,
+                6.395763000000443,
+                6.227813000123206
+              ],
+              "peak_increment_bytes": 16257024,
+              "base_allocated_bytes": 1644032
+            }
+          ]
+        }
+      },
+      "dt_recall_progressive": {
+        "params": 8064,
+        "losses": [
+          0.6923176646232605,
+          0.6876264810562134,
+          0.6849189400672913,
+          0.6743038296699524,
+          0.6693907380104065,
+          0.6677250862121582
+        ],
+        "train_seconds": 0.07053078699982507,
+        "alpha": 0.01,
+        "results": {
+          "validation": [
+            {
+              "steps": 2,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                1.3395789999322005,
+                1.2945510000008653,
+                1.2617849999969621
+              ],
+              "peak_increment_bytes": 1585152,
+              "base_allocated_bytes": 1603072
+            },
+            {
+              "steps": 4,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                2.540958000054161,
+                2.389993000178947,
+                2.303858000004766
+              ],
+              "peak_increment_bytes": 1658880,
+              "base_allocated_bytes": 1603072
+            },
+            {
+              "steps": 8,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                4.122862000031091,
+                4.38277700004619,
+                4.173920000084763
+              ],
+              "peak_increment_bytes": 1806336,
+              "base_allocated_bytes": 1603072
+            }
+          ],
+          "same_size": [
+            {
+              "steps": 2,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                1.2428889999682724,
+                1.2278130000140663,
+                1.202082999952836
+              ],
+              "peak_increment_bytes": 1585152,
+              "base_allocated_bytes": 1603072
+            },
+            {
+              "steps": 4,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                2.2794340000018565,
+                2.184051999847725,
+                2.2199330001058115
+              ],
+              "peak_increment_bytes": 1658880,
+              "base_allocated_bytes": 1603072
+            },
+            {
+              "steps": 8,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                4.072104999977455,
+                4.066878000003271,
+                4.026374000204669
+              ],
+              "peak_increment_bytes": 1806336,
+              "base_allocated_bytes": 1603072
+            }
+          ],
+          "unseen_size": [
+            {
+              "steps": 2,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                2.2161140000207524,
+                2.1825440001066454,
+                2.1763120000741765
+              ],
+              "peak_increment_bytes": 14266368,
+              "base_allocated_bytes": 1603072
+            },
+            {
+              "steps": 4,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                3.7643470000148227,
+                4.089592999889646,
+                4.020645000082368
+              ],
+              "peak_increment_bytes": 15427584,
+              "base_allocated_bytes": 1603072
+            },
+            {
+              "steps": 8,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                9.00265300015235,
+                6.981828000107271,
+                7.5530180001806
+              ],
+              "peak_increment_bytes": 16257024,
+              "base_allocated_bytes": 1603072
+            }
+          ]
+        }
+      },
+      "cin_adapter": {
+        "params": 22,
+        "losses": [
+          0.7574224472045898,
+          0.7996903657913208,
+          0.7816112041473389,
+          0.8062748908996582,
+          0.7848414182662964,
+          0.7679650187492371
+        ],
+        "train_seconds": 0.17880988199999592,
+        "alpha": 0.0,
+        "results": {
+          "validation": [
+            {
+              "steps": 2,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                2.5872910000543925,
+                2.6784529998167272,
+                2.4848739999470126
+              ],
+              "peak_increment_bytes": 940544,
+              "base_allocated_bytes": 18608640
+            },
+            {
+              "steps": 4,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                4.600780000146187,
+                4.555250000066735,
+                4.814058999954796
+              ],
+              "peak_increment_bytes": 1014272,
+              "base_allocated_bytes": 18608640
+            },
+            {
+              "steps": 8,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                8.805555999970238,
+                8.915211000157797,
+                9.137235000025612
+              ],
+              "peak_increment_bytes": 1161728,
+              "base_allocated_bytes": 18608640
+            }
+          ],
+          "same_size": [
+            {
+              "steps": 2,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                2.5229660000150034,
+                2.4677870001141855,
+                2.564274999940608
+              ],
+              "peak_increment_bytes": 940544,
+              "base_allocated_bytes": 18608640
+            },
+            {
+              "steps": 4,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                4.768127000033928,
+                4.770137000150498,
+                4.792750999968121
+              ],
+              "peak_increment_bytes": 1014272,
+              "base_allocated_bytes": 18608640
+            },
+            {
+              "steps": 8,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                8.782036999946286,
+                8.93119200009096,
+                8.682132000103593
+              ],
+              "peak_increment_bytes": 1161728,
+              "base_allocated_bytes": 18608640
+            }
+          ],
+          "unseen_size": [
+            {
+              "steps": 2,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                2.685387999918021,
+                2.5164329999824986,
+                2.493516999948042
+              ],
+              "peak_increment_bytes": 8460800,
+              "base_allocated_bytes": 18608640
+            },
+            {
+              "steps": 4,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                4.656762999957209,
+                4.60922299998856,
+                4.636660999949527
+              ],
+              "peak_increment_bytes": 9124352,
+              "base_allocated_bytes": 18608640
+            },
+            {
+              "steps": 8,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                8.973607000143602,
+                8.689368999966973,
+                8.776610000040819
+              ],
+              "peak_increment_bytes": 10451456,
+              "base_allocated_bytes": 18608640
+            }
+          ]
+        }
+      }
+    },
+    "official_pretrained": {
+      "width": 128,
+      "epoch": 42,
+      "sha256": "0e81e4682ec206883be635ebc348043bf17a3bd27999abb9d2cc95b946cd0458",
+      "params": 783504,
+      "results": {
+        "same_size": [
+          {
+            "steps": 4,
+            "exact_count": 0,
+            "count": 8,
+            "batch_latency_ms": [
+              4.881424000132029,
+              5.875401000139391,
+              5.568803999949523
+            ],
+            "peak_increment_bytes": 16034304,
+            "base_allocated_bytes": 21716992
+          },
+          {
+            "steps": 30,
+            "exact_count": 8,
+            "count": 8,
+            "batch_latency_ms": [
+              34.46771800008719,
+              34.554167999885976,
+              34.28366000002825
+            ],
+            "peak_increment_bytes": 17404416,
+            "base_allocated_bytes": 21716992
+          },
+          {
+            "steps": 60,
+            "exact_count": 8,
+            "count": 8,
+            "batch_latency_ms": [
+              65.95823099996778,
+              63.10376400006135,
+              63.21695299993735
+            ],
+            "peak_increment_bytes": 18180096,
+            "base_allocated_bytes": 21716992
+          }
+        ],
+        "unseen_size": [
+          {
+            "steps": 4,
+            "exact_count": 0,
+            "count": 8,
+            "batch_latency_ms": [
+              33.69889200007492,
+              32.85161999997399,
+              32.25976500016259
+            ],
+            "peak_increment_bytes": 131901440,
+            "base_allocated_bytes": 21716992
+          },
+          {
+            "steps": 30,
+            "exact_count": 0,
+            "count": 8,
+            "batch_latency_ms": [
+              269.07654799992997,
+              263.7257789999694,
+              256.8362340000476
+            ],
+            "peak_increment_bytes": 140019712,
+            "base_allocated_bytes": 21716992
+          },
+          {
+            "steps": 60,
+            "exact_count": 2,
+            "count": 8,
+            "batch_latency_ms": [
+              495.6545029999688,
+              498.3797970000978,
+              494.24515599980623
+            ],
+            "peak_increment_bytes": 149972992,
+            "base_allocated_bytes": 21716992
+          }
+        ]
+      }
+    }
+  },
+  "prefix_sums": {
+    "oracle": {
+      "train": {
+        "count": 32,
+        "correct": 32,
+        "cpu_ms_per_instance": 0.03932606249890114,
+        "input_shape": [
+          32,
+          1,
+          32
+        ],
+        "inputs_sha256": "1f838cbdcae0e73856c371dab99c235264fa8e050e6a2c4be0a2e3526e0124c6"
+      },
+      "validation": {
+        "count": 8,
+        "correct": 8,
+        "cpu_ms_per_instance": 0.022186500018506194,
+        "input_shape": [
+          8,
+          1,
+          32
+        ],
+        "inputs_sha256": "b9cebf8e0f445556d071ebc5d29db31a44b084e5cbfe96e6171a37f5778e47ac"
+      },
+      "same_size": {
+        "count": 8,
+        "correct": 8,
+        "cpu_ms_per_instance": 0.025844499987215386,
+        "input_shape": [
+          8,
+          1,
+          32
+        ],
+        "inputs_sha256": "dd3806f6acf216d7a4030c1c24d5e990504c562030a7d517d02250c83649b0db"
+      },
+      "unseen_size": {
+        "count": 8,
+        "correct": 8,
+        "cpu_ms_per_instance": 0.030872499991119184,
+        "input_shape": [
+          8,
+          1,
+          512
+        ],
+        "inputs_sha256": "94985171451d489086ac3d6d3e8a813e2bcd1a160c4db84c821b1d796fa8245e"
+      }
+    },
+    "variants": {
+      "dt": {
+        "params": 1104,
+        "losses": [
+          0.6932567358016968,
+          0.6932220458984375,
+          0.693345308303833,
+          0.6935438513755798,
+          0.6932730674743652,
+          0.6933108568191528
+        ],
+        "train_seconds": 0.046751920000133396,
+        "alpha": 0.0,
+        "results": {
+          "validation": [
+            {
+              "steps": 2,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                1.1953809998885845,
+                1.2342990000888676,
+                1.157670000111466
+              ],
+              "peak_increment_bytes": 47104,
+              "base_allocated_bytes": 17140736
+            },
+            {
+              "steps": 4,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                2.0727860000988585,
+                2.124776000073325,
+                2.1125080002093455
+              ],
+              "peak_increment_bytes": 51200,
+              "base_allocated_bytes": 17140736
+            },
+            {
+              "steps": 8,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                4.001264999942578,
+                3.6256660000617558,
+                3.5831279999456456
+              ],
+              "peak_increment_bytes": 59392,
+              "base_allocated_bytes": 17140736
+            }
+          ],
+          "same_size": [
+            {
+              "steps": 2,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                1.1527429999205197,
+                1.1459049999302806,
+                1.1403749999772117
+              ],
+              "peak_increment_bytes": 47104,
+              "base_allocated_bytes": 17140736
+            },
+            {
+              "steps": 4,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                1.9570389999898907,
+                2.0414099999470636,
+                1.9185229998583964
+              ],
+              "peak_increment_bytes": 51200,
+              "base_allocated_bytes": 17140736
+            },
+            {
+              "steps": 8,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                3.646281000101226,
+                3.635320000057618,
+                3.5341540001354588
+              ],
+              "peak_increment_bytes": 59392,
+              "base_allocated_bytes": 17140736
+            }
+          ],
+          "unseen_size": [
+            {
+              "steps": 2,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                1.186431999940396,
+                1.0813439998855756,
+                1.0676679999050975
+              ],
+              "peak_increment_bytes": 753664,
+              "base_allocated_bytes": 17140736
+            },
+            {
+              "steps": 4,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                2.044124999883934,
+                2.0112419999804843,
+                1.9715199998699973
+              ],
+              "peak_increment_bytes": 819200,
+              "base_allocated_bytes": 17140736
+            },
+            {
+              "steps": 8,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                3.7614249999933236,
+                3.7260270000842866,
+                3.7850569999591244
+              ],
+              "peak_increment_bytes": 950272,
+              "base_allocated_bytes": 17140736
+            }
+          ]
+        }
+      },
+      "dt_recall_progressive": {
+        "params": 1320,
+        "losses": [
+          0.6931132078170776,
+          0.6931700706481934,
+          0.6931701302528381,
+          0.693152904510498,
+          0.6931798458099365,
+          0.693147599697113
+        ],
+        "train_seconds": 0.06931714800020927,
+        "alpha": 1.0,
+        "results": {
+          "validation": [
+            {
+              "steps": 2,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                1.33828100001665,
+                1.2366119999569491,
+                1.2428469999576919
+              ],
+              "peak_increment_bytes": 56320,
+              "base_allocated_bytes": 17141760
+            },
+            {
+              "steps": 4,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                2.2434399998019217,
+                2.1968789999391447,
+                2.200399000003017
+              ],
+              "peak_increment_bytes": 60416,
+              "base_allocated_bytes": 17141760
+            },
+            {
+              "steps": 8,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                4.307605000121839,
+                4.219102999968527,
+                4.375388999960705
+              ],
+              "peak_increment_bytes": 68608,
+              "base_allocated_bytes": 17141760
+            }
+          ],
+          "same_size": [
+            {
+              "steps": 2,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                1.6886670000531012,
+                1.2778390000676154,
+                1.331945999936579
+              ],
+              "peak_increment_bytes": 56320,
+              "base_allocated_bytes": 17141760
+            },
+            {
+              "steps": 4,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                2.2959069999615167,
+                2.209820000189211,
+                2.228124000112075
+              ],
+              "peak_increment_bytes": 60416,
+              "base_allocated_bytes": 17141760
+            },
+            {
+              "steps": 8,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                4.560336999929859,
+                4.397615000016231,
+                4.25058199994055
+              ],
+              "peak_increment_bytes": 68608,
+              "base_allocated_bytes": 17141760
+            }
+          ],
+          "unseen_size": [
+            {
+              "steps": 2,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                1.3446179998481966,
+                1.3009709998641483,
+                1.3376790000165784
+              ],
+              "peak_increment_bytes": 901120,
+              "base_allocated_bytes": 17141760
+            },
+            {
+              "steps": 4,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                2.2793130001446116,
+                2.324771000075998,
+                2.2918850002042745
+              ],
+              "peak_increment_bytes": 966656,
+              "base_allocated_bytes": 17141760
+            },
+            {
+              "steps": 8,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                4.298854999888135,
+                4.423561999828962,
+                4.338881999956357
+              ],
+              "peak_increment_bytes": 1097728,
+              "base_allocated_bytes": 17141760
+            }
+          ]
+        }
+      },
+      "cin_adapter": {
+        "params": 14,
+        "losses": [
+          0.7026970982551575,
+          0.7052301168441772,
+          0.7000159025192261,
+          0.6926516890525818,
+          0.7000344395637512,
+          0.7041080594062805
+        ],
+        "train_seconds": 0.08927066100000047,
+        "alpha": 0.0,
+        "results": {
+          "validation": [
+            {
+              "steps": 2,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                2.052427999842621,
+                2.0554449999963254,
+                2.079279999861683
+              ],
+              "peak_increment_bytes": 31232,
+              "base_allocated_bytes": 17135616
+            },
+            {
+              "steps": 4,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                3.8735450000331184,
+                3.45648200004689,
+                3.3864859999539476
+              ],
+              "peak_increment_bytes": 35328,
+              "base_allocated_bytes": 17135616
+            },
+            {
+              "steps": 8,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                6.578470000022207,
+                6.682157999875926,
+                6.460501999981716
+              ],
+              "peak_increment_bytes": 43520,
+              "base_allocated_bytes": 17135616
+            }
+          ],
+          "same_size": [
+            {
+              "steps": 2,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                1.876330000186499,
+                1.8136749999939639,
+                1.7538370000238501
+              ],
+              "peak_increment_bytes": 31232,
+              "base_allocated_bytes": 17135616
+            },
+            {
+              "steps": 4,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                3.4803169999122474,
+                3.399761000082435,
+                3.36204799987172
+              ],
+              "peak_increment_bytes": 35328,
+              "base_allocated_bytes": 17135616
+            },
+            {
+              "steps": 8,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                6.510987999945428,
+                6.544376999954693,
+                8.118797000179256
+              ],
+              "peak_increment_bytes": 43520,
+              "base_allocated_bytes": 17135616
+            }
+          ],
+          "unseen_size": [
+            {
+              "steps": 2,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                1.8006010000135575,
+                1.7722409997986688,
+                1.7854160000752017
+              ],
+              "peak_increment_bytes": 492032,
+              "base_allocated_bytes": 17135616
+            },
+            {
+              "steps": 4,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                3.4059959998558043,
+                3.411629000083849,
+                3.4415979998811963
+              ],
+              "peak_increment_bytes": 557568,
+              "base_allocated_bytes": 17135616
+            },
+            {
+              "steps": 8,
+              "exact_count": 0,
+              "count": 8,
+              "batch_latency_ms": [
+                6.496907999917312,
+                6.518529999993916,
+                6.508875999998054
+              ],
+              "peak_increment_bytes": 688640,
+              "base_allocated_bytes": 17135616
+            }
+          ]
+        }
+      }
+    },
+    "official_pretrained": {
+      "width": 400,
+      "epoch": 5,
+      "sha256": "081b44d4ff2f08354e7dd68372d5c1afd63aa1596d25b6f560c73ebae54e53c6",
+      "params": 3123600,
+      "results": {
+        "same_size": [
+          {
+            "steps": 4,
+            "exact_count": 0,
+            "count": 8,
+            "batch_latency_ms": [
+              3.597178999825701,
+              3.498520999983157,
+              4.281456000171602
+            ],
+            "peak_increment_bytes": 2468864,
+            "base_allocated_bytes": 29709312
+          },
+          {
+            "steps": 30,
+            "exact_count": 8,
+            "count": 8,
+            "batch_latency_ms": [
+              22.31904800009943,
+              22.281636999878174,
+              21.465511999849696
+            ],
+            "peak_increment_bytes": 2522112,
+            "base_allocated_bytes": 29709312
+          },
+          {
+            "steps": 60,
+            "exact_count": 8,
+            "count": 8,
+            "batch_latency_ms": [
+              43.121100999997,
+              43.16529899983834,
+              44.38008500005708
+            ],
+            "peak_increment_bytes": 2583552,
+            "base_allocated_bytes": 29709312
+          }
+        ],
+        "unseen_size": [
+          {
+            "steps": 4,
+            "exact_count": 0,
+            "count": 8,
+            "batch_latency_ms": [
+              23.050523999927464,
+              25.085991999958424,
+              22.851885999898514
+            ],
+            "peak_increment_bytes": 39689728,
+            "base_allocated_bytes": 29709312
+          },
+          {
+            "steps": 30,
+            "exact_count": 0,
+            "count": 8,
+            "batch_latency_ms": [
+              167.97754000003806,
+              170.4221529998904,
+              173.99694400000953
+            ],
+            "peak_increment_bytes": 40541696,
+            "base_allocated_bytes": 29709312
+          },
+          {
+            "steps": 60,
+            "exact_count": 0,
+            "count": 8,
+            "batch_latency_ms": [
+              339.46011399984855,
+              341.59067400014465,
+              331.69927700009794
+            ],
+            "peak_increment_bytes": 41524736,
+            "base_allocated_bytes": 29709312
+          }
+        ]
+      }
+    }
+  }
+}

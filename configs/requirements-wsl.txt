@@ -1,0 +1,9 @@
+# Python 3.12 on Ubuntu x86_64 / WSL2. Install into a dedicated virtual environment.
+torch==2.8.0
+jax[cuda12]==0.6.2
+numpy==2.2.6
+scipy==1.15.3
+icecream==2.1.4
+einops==0.8.1
+tqdm==4.67.1
+matplotlib==3.10.3

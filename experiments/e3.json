@@ -1,0 +1,167 @@
+[
+  {
+    "kind": "cNCA",
+    "width": 8,
+    "lr": 0.003,
+    "seeds": 1,
+    "device": "cuda:0",
+    "updates": 2,
+    "train_seconds_including_compile": 6.897333582999863,
+    "training_examples_seen": 8,
+    "validation_count": 16,
+    "state_per_cell": 4,
+    "parameters": 1340,
+    "losses": [
+      [
+        0,
+        0.4889110326766968
+      ],
+      [
+        1,
+        0.7243354320526123
+      ]
+    ],
+    "validation_success": [
+      0.1875
+    ],
+    "validation_mean_error": [
+      0.6991703510284424
+    ]
+  },
+  {
+    "kind": "cNCA",
+    "width": 16,
+    "lr": 0.003,
+    "seeds": 1,
+    "device": "cuda:0",
+    "updates": 2,
+    "train_seconds_including_compile": 4.493496456999992,
+    "training_examples_seen": 8,
+    "validation_count": 16,
+    "state_per_cell": 4,
+    "parameters": 2676,
+    "losses": [
+      [
+        0,
+        0.4889110326766968
+      ],
+      [
+        1,
+        0.7243496775627136
+      ]
+    ],
+    "validation_success": [
+      0.1875
+    ],
+    "validation_mean_error": [
+      0.6991590261459351
+    ]
+  },
+  {
+    "kind": "NCA",
+    "width": 8,
+    "lr": 0.003,
+    "seeds": 1,
+    "device": "cuda:0",
+    "updates": 2,
+    "train_seconds_including_compile": 2.306990987000063,
+    "training_examples_seen": 8,
+    "validation_count": 16,
+    "state_per_cell": 4,
+    "parameters": 1340,
+    "losses": [
+      [
+        0,
+        0.5
+      ],
+      [
+        1,
+        0.5894448757171631
+      ]
+    ],
+    "validation_success": [
+      0.0
+    ],
+    "validation_mean_error": [
+      0.6588479280471802
+    ]
+  },
+  {
+    "kind": "Tstateless",
+    "width": 8,
+    "lr": 0.003,
+    "seeds": 1,
+    "device": "cuda:0",
+    "updates": 2,
+    "train_seconds_including_compile": 5.700417932999926,
+    "training_examples_seen": 8,
+    "validation_count": 16,
+    "state_per_cell": 4,
+    "parameters": 113,
+    "losses": [
+      [
+        0,
+        0.49988794326782227
+      ],
+      [
+        1,
+        0.75
+      ]
+    ],
+    "validation_success": [
+      0.1875
+    ],
+    "validation_mean_error": [
+      0.6952857375144958
+    ]
+  },
+  {
+    "kind": "T",
+    "width": 8,
+    "lr": 0.003,
+    "seeds": 1,
+    "device": "cuda:0",
+    "updates": 2,
+    "train_seconds_including_compile": 4.922522690000051,
+    "training_examples_seen": 8,
+    "validation_count": 16,
+    "state_per_cell": 4,
+    "parameters": 6,
+    "losses": [
+      [
+        0,
+        0.5
+      ],
+      [
+        1,
+        0.75
+      ]
+    ],
+    "validation_success": [
+      0.1875
+    ],
+    "validation_mean_error": [
+      0.7203021049499512
+    ]
+  },
+  {
+    "kind": "hand",
+    "width": 8,
+    "lr": 0.003,
+    "seeds": 1,
+    "device": "cuda:0",
+    "updates": 0,
+    "train_seconds_including_compile": 0.044023443000014595,
+    "training_examples_seen": 0,
+    "validation_count": 16,
+    "state_per_cell": 4,
+    "parameters": 6,
+    "losses": [],
+    "validation_success": [
+      1.0
+    ],
+    "validation_mean_error": [
+      9.845592103374656e-06
+    ]
+  }
+]

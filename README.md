@@ -14,3 +14,5 @@ CIN-T-R1-iso가 학습 격자보다 큰 문제에서도 국소 규칙을 반복�
 | 이전 인계 내용과 결정 | [이력](history/) · [결정 기록](docs/DECISIONS.md) |
 
 다음 검증 순서는 Deep Thinking의 미로·prefix sum 출력 비교, 반복을 늘릴 때의 성능 하락, 충분히 학습한 보존형 NCA 비교다. 15쌍 곱 간섭, WINN 확장, 계층형 큐브, 희소 연산 최적화는 보류한다.
+
+이 연구 브랜치의 RTX 3060 실행 결과와 재현 명령은 [Phase 3 개발 보고서](docs/PHASE3_DEVELOPMENT_REPORT.md), [실험 규약](docs/EXPERIMENT_PROTOCOL.md), [Claude Code 인계서](docs/CLAUDE_CODE_HANDOFF.md)에 있다.

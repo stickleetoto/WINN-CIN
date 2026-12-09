@@ -1,0 +1,33 @@
+{
+  "cpu": {
+    "device": "TFRT_CPU_0",
+    "max_reference_delta": 1.2665987014770508e-06,
+    "max_mass_drift": 9.5367431640625e-07,
+    "max_l1_increase": 0.0,
+    "masked_max": 0.0,
+    "first_content_delta": 0.0,
+    "jax_update_loss_before": 0.02652616798877716,
+    "jax_update_loss_after": 0.02651364542543888
+  },
+  "gpu": {
+    "device": "cuda:0",
+    "max_reference_delta": 9.5367431640625e-07,
+    "max_mass_drift": 1.9073486328125e-06,
+    "max_l1_increase": 0.0,
+    "masked_max": 0.0,
+    "first_content_delta": 0.0,
+    "jax_update_loss_before": 0.02652616798877716,
+    "jax_update_loss_after": 0.026513665914535522
+  },
+  "max_cpu_gpu_delta": 6.258487701416016e-07,
+  "platform": "Linux-6.18.33.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "python": "3.12.3",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "jax": "0.6.2",
+  "jaxlib": "0.6.2",
+  "gpu_name": "NVIDIA GeForce RTX 3060",
+  "wsl_meminfo": "MemTotal:       16331408 kB",
+  "disk_free_bytes": 363258400768,
+  "gpu_snapshot": "driver_version, memory.total [MiB], memory.used [MiB], utilization.gpu [%]\n596.21, 12288 MiB, 912 MiB, 34 %"
+}

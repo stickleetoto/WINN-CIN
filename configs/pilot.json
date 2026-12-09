@@ -1,0 +1,23 @@
+{
+  "seed": 3060,
+  "train_seed": 3101,
+  "val_seed": 3102,
+  "eval_seed": 3103,
+  "grid": 4,
+  "train_count": 64,
+  "val_count": 16,
+  "batch": 4,
+  "updates": 6,
+  "lr": 0.002,
+  "fixed_steps": 24,
+  "random_min": 12,
+  "random_max": 48,
+  "tail": 6,
+  "eval_sizes": [
+    4,
+    6,
+    8,
+    12
+  ],
+  "eval_count": 16
+}

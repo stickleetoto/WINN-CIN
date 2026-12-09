@@ -1,0 +1,22 @@
+{
+  "maze_data_train_9": {
+    "url": "https://www.cs.umd.edu/~tomg/download/Easy_to_Hard_Datav2/maze_data_train_9.tar.gz",
+    "bytes": 10202558,
+    "sha256": "1d403b8575ff3e5fc28be7ab3982ca170bc566a2e92a3c50b4e077389c23faca"
+  },
+  "maze_data_test_9": {
+    "url": "https://www.cs.umd.edu/~tomg/download/Easy_to_Hard_Datav2/maze_data_test_9.tar.gz",
+    "bytes": 2037982,
+    "sha256": "eb5ebc8cbe23a6ad92d4a8a573ca86b83ec524e5c869e776cbb773a2f0b324a5"
+  },
+  "maze_data_test_33": {
+    "url": "https://www.cs.umd.edu/~tomg/download/Easy_to_Hard_Datav2/maze_data_test_33.tar.gz",
+    "bytes": 21926691,
+    "sha256": "0d22b8ae371dadfc20a931db79771a1001266363aee425547afaeaa0c2195a3b"
+  },
+  "prefix_sums_data": {
+    "url": "https://www.cs.umd.edu/~tomg/download/Easy_to_Hard_Datav2/prefix_sums_data.tar.gz",
+    "bytes": 14560878,
+    "sha256": "6e76c39a19c9578503e0d7fd946759db9e55ad5014331b8ac93d07fcf8a3171b"
+  }
+}

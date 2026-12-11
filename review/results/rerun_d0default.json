@@ -1,0 +1,16 @@
+{
+ "cpu": {
+  "device": "TFRT_CPU_0",
+  "max_reference_delta": 1.2665987014770508e-06,
+  "max_mass_drift": 9.5367431640625e-07,
+  "max_l1_increase": 0.0,
+  "masked_max": 0.0,
+  "first_content_delta": 0.0,
+  "jax_update_loss_before": 0.02652616798877716,
+  "jax_update_loss_after": 0.02651364542543888
+ },
+ "cuda": {
+  "error": "ArithmeticError('cuda: first=0.0, masked=0.0, delta=0.0025043487548828125, drift=1.9073486328125e-06, growth=0.0')"
+ },
+ "JAX_DEFAULT_MATMUL_PRECISION": null
+}

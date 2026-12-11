@@ -1,0 +1,25 @@
+test_1d_and_2d_generalisation (review.test_independent.EquivalenceTests.test_1d_and_2d_generalisation) ... ok
+test_3d_checkpoints_and_hand_rule (review.test_independent.EquivalenceTests.test_3d_checkpoints_and_hand_rule) ... ok
+test_3d_non_cubic_random_params_float64 (review.test_independent.EquivalenceTests.test_3d_non_cubic_random_params_float64) ... ok
+test_cuda_float32_vs_float64_reference (review.test_independent.EquivalenceTests.test_cuda_float32_vs_float64_reference) ... ok
+test_jax_phase2_matches_reference (review.test_independent.EquivalenceTests.test_jax_phase2_matches_reference) ... ok
+test_gradcheck_float64 (review.test_independent.GradientTests.test_gradcheck_float64) ... ok
+test_torch_and_jax_delivery_loss_gradients_agree (review.test_independent.GradientTests.test_torch_and_jax_delivery_loss_gradients_agree) ... <review-worktree>/review/test_independent.py:250: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:835.)
+  self.assertAlmostEqual(float(jl), float(tl), places=5)
+ok
+test_closed_gates_identity_and_synchrony (review.test_independent.InvariantTests.test_closed_gates_identity_and_synchrony) ... ok
+test_component_conservation_and_l1 (review.test_independent.InvariantTests.test_component_conservation_and_l1) ... ok
+test_gates_respect_masks_after_every_step (review.test_independent.InvariantTests.test_gates_respect_masks_after_every_step) ... ok
+test_kappa_h_zero_makes_rollout_linear_in_content (review.test_independent.InvariantTests.test_kappa_h_zero_makes_rollout_linear_in_content) ... ok
+test_long_rollout_float32_gpu_stability (review.test_independent.InvariantTests.test_long_rollout_float32_gpu_stability) ... ok
+test_no_wraparound_with_mass_on_boundary (review.test_independent.InvariantTests.test_no_wraparound_with_mass_on_boundary) ... ok
+test_unmasked_external_gates_are_not_sanitised (review.test_independent.InvariantTests.test_unmasked_external_gates_are_not_sanitised)
+Robustness probe: IsoRule trusts the caller's gates. A non-zero gate on the boundary slab wraps content. ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 62.141s
+
+OK
+
+  CUDA float32 vs float64 reference, 48 steps: max|diff|=1.949e-06

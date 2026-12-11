@@ -1,0 +1,57 @@
+E1 config {'seed': 3060, 'dt_width': 8, 'lr': 0.001, 'updates': 6, 'batch': 4, 'train_steps': 4, 'eval_steps': [2, 4, 8]} NVIDIA GeForce RTX 3060 highest False
+[mazes] oracle {'train': (32, 32, [32, 3, 24, 24]), 'validation': (8, 8, [8, 3, 24, 24]), 'same_size': (8, 8, [8, 3, 24, 24]), 'unseen_size': (8, 8, [8, 3, 72, 72])}
+  dt: params=7272 losses=[0.6902, 0.6752, 0.6669, 0.6397, 0.6365, 0.6508]
+    exact={'validation': [(2, 0), (4, 0), (8, 0)], 'same_size': [(2, 0), (4, 0), (8, 0)], 'unseen_size': [(2, 0), (4, 0), (8, 0)]}
+    unseen median_ms/peakMiB=[(2, 2.22, 13.61), (4, 3.44, 14.24), (8, 6.4, 15.5)]
+  dt_recall_progressive: params=8064 losses=[0.6923, 0.6876, 0.6849, 0.6743, 0.6694, 0.6677]
+    exact={'validation': [(2, 0), (4, 0), (8, 0)], 'same_size': [(2, 0), (4, 0), (8, 0)], 'unseen_size': [(2, 0), (4, 0), (8, 0)]}
+    unseen median_ms/peakMiB=[(2, 2.18, 13.61), (4, 4.02, 14.71), (8, 7.55, 15.5)]
+  cin_adapter: params=22 losses=[0.7574, 0.7997, 0.7816, 0.8063, 0.7848, 0.768]
+    exact={'validation': [(2, 0), (4, 0), (8, 0)], 'same_size': [(2, 0), (4, 0), (8, 0)], 'unseen_size': [(2, 0), (4, 0), (8, 0)]}
+    unseen median_ms/peakMiB=[(2, 2.52, 8.07), (4, 4.64, 8.7), (8, 8.78, 9.97)]
+  official width=128 epoch=42 params=783504
+    same_size: [(4, 0, 8), (30, 8, 8), (60, 8, 8)]
+    unseen_size: [(4, 0, 8), (30, 0, 8), (60, 2, 8)]
+[prefix_sums] oracle {'train': (32, 32, [32, 1, 32]), 'validation': (8, 8, [8, 1, 32]), 'same_size': (8, 8, [8, 1, 32]), 'unseen_size': (8, 8, [8, 1, 512])}
+  dt: params=1104 losses=[0.6933, 0.6932, 0.6933, 0.6935, 0.6933, 0.6933]
+    exact={'validation': [(2, 0), (4, 0), (8, 0)], 'same_size': [(2, 0), (4, 0), (8, 0)], 'unseen_size': [(2, 0), (4, 0), (8, 0)]}
+    unseen median_ms/peakMiB=[(2, 1.08, 0.72), (4, 2.01, 0.78), (8, 3.76, 0.91)]
+  dt_recall_progressive: params=1320 losses=[0.6931, 0.6932, 0.6932, 0.6932, 0.6932, 0.6931]
+    exact={'validation': [(2, 0), (4, 0), (8, 0)], 'same_size': [(2, 0), (4, 0), (8, 0)], 'unseen_size': [(2, 0), (4, 0), (8, 0)]}
+    unseen median_ms/peakMiB=[(2, 1.34, 0.86), (4, 2.29, 0.92), (8, 4.34, 1.05)]
+  cin_adapter: params=14 losses=[0.7027, 0.7052, 0.7, 0.6927, 0.7, 0.7041]
+    exact={'validation': [(2, 0), (4, 0), (8, 0)], 'same_size': [(2, 0), (4, 0), (8, 0)], 'unseen_size': [(2, 0), (4, 0), (8, 0)]}
+    unseen median_ms/peakMiB=[(2, 1.79, 0.47), (4, 3.41, 0.53), (8, 6.51, 0.66)]
+  official width=400 epoch=5 params=3123600
+    same_size: [(4, 0, 8), (30, 8, 8), (60, 8, 8)]
+    unseen_size: [(4, 0, 8), (30, 0, 8), (60, 0, 8)]
+E2 config {'seed': 3060, 'train_seed': 3101, 'val_seed': 3102, 'eval_seed': 3103, 'grid': 4, 'train_count': 64, 'val_count': 16, 'batch': 4, 'updates': 6, 'lr': 0.002, 'fixed_steps': 24, 'random_min': 12, 'random_max': 48, 'tail': 6, 'eval_sizes': [4, 6, 8, 12], 'eval_count': 16}
+  replay val_4: max_seed_delta=0.0 curve=[(24, 98.398), (36, 95.391), (48, 85.82)]
+  replay big_6: max_seed_delta=0.0 curve=[(36, 95.0), (54, 84.219), (72, 75.469)]
+  replay big_8: max_seed_delta=0.0 curve=[(48, 65.625), (72, 57.5), (96, 53.75)]
+  ten_checkpoints 4^3: [(24, 160, 160, 160, 160, {'connected': (13, 130), 'disconnected': (3, 30), 'mixed': (0, 0)}), (36, 147, 160, 147, 160, {'connected': (13, 117), 'disconnected': (3, 30), 'mixed': (0, 0)}), (48, 122, 160, 122, 160, {'connected': (13, 92), 'disconnected': (3, 30), 'mixed': (0, 0)})]
+  ten_checkpoints 6^3: [(36, 129, 160, 129, 129, {'connected': (9, 69), 'disconnected': (3, 30), 'mixed': (4, 30)}), (54, 124, 160, 114, 129, {'connected': (9, 65), 'disconnected': (3, 30), 'mixed': (4, 29)}), (72, 124, 160, 104, 129, {'connected': (9, 55), 'disconnected': (3, 30), 'mixed': (4, 39)})]
+  ten_checkpoints 8^3: [(48, 112, 160, 112, 112, {'connected': (11, 64), 'disconnected': (3, 30), 'mixed': (2, 18)}), (72, 102, 160, 93, 112, {'connected': (11, 55), 'disconnected': (3, 30), 'mixed': (2, 17)}), (96, 97, 160, 87, 112, {'connected': (11, 50), 'disconnected': (3, 30), 'mixed': (2, 17)})]
+  ten_checkpoints 12^3: [(72, 48, 160, 48, 48, {'connected': (15, 38), 'disconnected': (1, 10), 'mixed': (0, 0)}), (108, 56, 160, 43, 48, {'connected': (15, 46), 'disconnected': (1, 10), 'mixed': (0, 0)}), (144, 54, 160, 40, 48, {'connected': (15, 44), 'disconnected': (1, 10), 'mixed': (0, 0)})]
+  hand 4^3: [(24, 16, 16, 16, 16, {'connected': (13, 13), 'disconnected': (3, 3), 'mixed': (0, 0)}), (36, 16, 16, 16, 16, {'connected': (13, 13), 'disconnected': (3, 3), 'mixed': (0, 0)}), (48, 16, 16, 16, 16, {'connected': (13, 13), 'disconnected': (3, 3), 'mixed': (0, 0)})]
+  hand 6^3: [(36, 14, 16, 14, 14, {'connected': (9, 8), 'disconnected': (3, 3), 'mixed': (4, 3)}), (54, 16, 16, 14, 14, {'connected': (9, 9), 'disconnected': (3, 3), 'mixed': (4, 4)}), (72, 16, 16, 14, 14, {'connected': (9, 9), 'disconnected': (3, 3), 'mixed': (4, 4)})]
+  hand 8^3: [(48, 14, 16, 14, 14, {'connected': (11, 10), 'disconnected': (3, 3), 'mixed': (2, 1)}), (72, 15, 16, 14, 14, {'connected': (11, 10), 'disconnected': (3, 3), 'mixed': (2, 2)}), (96, 15, 16, 14, 14, {'connected': (11, 10), 'disconnected': (3, 3), 'mixed': (2, 2)})]
+  hand 12^3: [(72, 14, 16, 14, 14, {'connected': (15, 13), 'disconnected': (1, 1), 'mixed': (0, 0)}), (108, 15, 16, 14, 14, {'connected': (15, 14), 'disconnected': (1, 1), 'mixed': (0, 0)}), (144, 16, 16, 14, 14, {'connected': (15, 15), 'disconnected': (1, 1), 'mixed': (0, 0)})]
+  seed0_clamped_no_updates 4^3: [(24, 16, 16, 16, 16, {'connected': (13, 13), 'disconnected': (3, 3), 'mixed': (0, 0)}), (36, 16, 16, 16, 16, {'connected': (13, 13), 'disconnected': (3, 3), 'mixed': (0, 0)}), (48, 15, 16, 15, 16, {'connected': (13, 12), 'disconnected': (3, 3), 'mixed': (0, 0)})]
+  seed0_clamped_no_updates 6^3: [(36, 14, 16, 14, 14, {'connected': (9, 8), 'disconnected': (3, 3), 'mixed': (4, 3)}), (54, 12, 16, 11, 14, {'connected': (9, 6), 'disconnected': (3, 3), 'mixed': (4, 3)}), (72, 12, 16, 10, 14, {'connected': (9, 5), 'disconnected': (3, 3), 'mixed': (4, 4)})]
+  seed0_clamped_no_updates 8^3: [(48, 13, 16, 13, 13, {'connected': (11, 8), 'disconnected': (3, 3), 'mixed': (2, 2)}), (72, 13, 16, 12, 13, {'connected': (11, 8), 'disconnected': (3, 3), 'mixed': (2, 2)}), (96, 12, 16, 11, 13, {'connected': (11, 7), 'disconnected': (3, 3), 'mixed': (2, 2)})]
+  seed0_clamped_no_updates 12^3: [(72, 8, 16, 8, 8, {'connected': (15, 7), 'disconnected': (1, 1), 'mixed': (0, 0)}), (108, 7, 16, 6, 8, {'connected': (15, 6), 'disconnected': (1, 1), 'mixed': (0, 0)}), (144, 7, 16, 6, 8, {'connected': (15, 6), 'disconnected': (1, 1), 'mixed': (0, 0)})]
+  seed-0 original checkpoint, no fine-tune: {'4': [16, 12, 8], '6': [11, 9, 10], '8': [7, 6, 6], '12': [4, 4, 4]}
+  original seed0 aiso [-3.540252685546875, -3.132236957550049, 0.11183337867259979, 0.04367204010486603] kap [0.1796732395887375, -1.4650954008102417]
+  all-seed kap[:,0] (kappa_h) [0.18000000715255737, 0.1770000010728836, 0.12399999797344208, 0.20000000298023224, 0.1469999998807907, 0.2240000069141388, 0.1120000034570694, 0.03200000151991844, 0.13300000131130219, 0.07699999958276749]
+  pilot fixed: max|d aiso|=0.005781 max|d kap|=0.006058 horizons=[24, 24, 24, 24, 24, 24] losses=[0.0, 0.0, 0.0, 2e-05, 0.0, 0.0] eval={'4': [16, 12, 8], '6': [11, 9, 10], '8': [7, 6, 6], '12': [4, 4, 4]}
+  pilot random: max|d aiso|=0.009032 max|d kap|=0.008833 horizons=[16, 18, 31, 29, 14, 14] losses=[0.00016, 0.00208, 0.0, 0.0, 0.10354, 0.00103] eval={'4': [16, 12, 8], '6': [11, 9, 10], '8': [7, 6, 6], '12': [4, 4, 4]}
+  pilot tail: max|d aiso|=0.008604 max|d kap|=0.009017 horizons=[24, 24, 24, 24, 24, 24] losses=[0.0, 0.00014, 2e-05, 0.00163, 0.0018, 0.0] eval={'4': [16, 12, 8], '6': [11, 9, 10], '8': [7, 6, 6], '12': [4, 4, 4]}
+  pilot progressive: max|d aiso|=0.005885 max|d kap|=0.005875 horizons=[24, 24, 24, 24, 24, 24] losses=[0.0, 0.00105, 0.0, 6e-05, 0.1105, 0.29452] eval={'4': [16, 12, 8], '6': [11, 9, 10], '8': [7, 6, 6], '12': [4, 4, 4]}
+  pilot fixed_kh0: max|d aiso|=0.003202 max|d kap|=0.1797 horizons=[24, 24, 24, 24, 24, 24] losses=[0.0, 0.0, 0.0, 0.0, 1e-05, 0.0] eval={'4': [16, 16, 15], '6': [14, 12, 12], '8': [13, 13, 12], '12': [8, 7, 7]}
+E3 cNCA 8 lr 0.003 updates 2 params 1340 val [0.1875] n 16 sec 6.9
+E3 cNCA 16 lr 0.003 updates 2 params 2676 val [0.1875] n 16 sec 4.49
+E3 NCA 8 lr 0.003 updates 2 params 1340 val [0.0] n 16 sec 2.31
+E3 Tstateless 8 lr 0.003 updates 2 params 113 val [0.1875] n 16 sec 5.7
+E3 T 8 lr 0.003 updates 2 params 6 val [0.1875] n 16 sec 4.92
+E3 hand 8 lr 0.003 updates 0 params 6 val [1.0] n 16 sec 0.04

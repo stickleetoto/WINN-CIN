@@ -1,0 +1,31 @@
+{
+ "baseline_identical": true,
+ "clamp_identical": true,
+ "pilots": {
+  "fixed": {
+   "eval_identical": true,
+   "max_param_diff": 0.0,
+   "loss_diff": 0.0
+  },
+  "random": {
+   "eval_identical": true,
+   "max_param_diff": 0.0,
+   "loss_diff": 0.0
+  },
+  "tail": {
+   "eval_identical": true,
+   "max_param_diff": 0.0,
+   "loss_diff": 0.0
+  },
+  "progressive": {
+   "eval_identical": true,
+   "max_param_diff": 0.0,
+   "loss_diff": 0.0
+  },
+  "fixed_kh0": {
+   "eval_identical": true,
+   "max_param_diff": 0.0,
+   "loss_diff": 0.0
+  }
+ }
+}

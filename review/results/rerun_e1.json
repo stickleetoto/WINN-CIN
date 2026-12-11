@@ -1,0 +1,110 @@
+{
+ "mazes/dt": {
+  "exact_counts_identical": true,
+  "max_abs_loss_diff": 5.960464477539063e-08,
+  "median_latency_ms_unseen_8": 6.010121999906914,
+  "committed_median_latency_ms_unseen_8": 6.395763000000443
+ },
+ "mazes/dt_recall_progressive": {
+  "exact_counts_identical": true,
+  "max_abs_loss_diff": 0.0,
+  "median_latency_ms_unseen_8": 7.869463000020005,
+  "committed_median_latency_ms_unseen_8": 7.5530180001806
+ },
+ "mazes/cin_adapter": {
+  "exact_counts_identical": true,
+  "max_abs_loss_diff": 0.0,
+  "median_latency_ms_unseen_8": 9.020433000046069,
+  "committed_median_latency_ms_unseen_8": 8.776610000040819
+ },
+ "mazes/official": {
+  "same_size": [
+   [
+    4,
+    0,
+    0
+   ],
+   [
+    30,
+    8,
+    8
+   ],
+   [
+    60,
+    8,
+    8
+   ]
+  ],
+  "unseen_size": [
+   [
+    4,
+    0,
+    0
+   ],
+   [
+    30,
+    0,
+    0
+   ],
+   [
+    60,
+    2,
+    2
+   ]
+  ]
+ },
+ "prefix_sums/dt": {
+  "exact_counts_identical": true,
+  "max_abs_loss_diff": 0.0,
+  "median_latency_ms_unseen_8": 3.9109680000137814,
+  "committed_median_latency_ms_unseen_8": 3.7614249999933236
+ },
+ "prefix_sums/dt_recall_progressive": {
+  "exact_counts_identical": true,
+  "max_abs_loss_diff": 0.0,
+  "median_latency_ms_unseen_8": 4.625314000008984,
+  "committed_median_latency_ms_unseen_8": 4.338881999956357
+ },
+ "prefix_sums/cin_adapter": {
+  "exact_counts_identical": true,
+  "max_abs_loss_diff": 0.0,
+  "median_latency_ms_unseen_8": 6.7502030000241575,
+  "committed_median_latency_ms_unseen_8": 6.508875999998054
+ },
+ "prefix_sums/official": {
+  "same_size": [
+   [
+    4,
+    0,
+    0
+   ],
+   [
+    30,
+    8,
+    8
+   ],
+   [
+    60,
+    8,
+    8
+   ]
+  ],
+  "unseen_size": [
+   [
+    4,
+    0,
+    0
+   ],
+   [
+    30,
+    0,
+    0
+   ],
+   [
+    60,
+    0,
+    0
+   ]
+  ]
+ }
+}

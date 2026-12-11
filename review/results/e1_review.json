@@ -1,0 +1,135 @@
+{
+ "device": "NVIDIA GeForce RTX 3060",
+ "hashes": {
+  "maze_data_train_9.tar.gz": "1d403b8575ff3e5fc28be7ab3982ca170bc566a2e92a3c50b4e077389c23faca",
+  "maze_data_test_9.tar.gz": "eb5ebc8cbe23a6ad92d4a8a573ca86b83ec524e5c869e776cbb773a2f0b324a5",
+  "maze_data_test_33.tar.gz": "0d22b8ae371dadfc20a931db79771a1001266363aee425547afaeaa0c2195a3b",
+  "prefix_sums_data.tar.gz": "6e76c39a19c9578503e0d7fd946759db9e55ad5014331b8ac93d07fcf8a3171b",
+  "mazes_official.pth": "0e81e4682ec206883be635ebc348043bf17a3bd27999abb9d2cc95b946cd0458",
+  "prefix_sums_official.pth": "081b44d4ff2f08354e7dd68372d5c1afd63aa1596d25b6f560c73ebae54e53c6"
+ },
+ "leakage": {
+  "maze_train9_n": 50000,
+  "maze_test9_n": 10000,
+  "maze_test33_n": 10000,
+  "maze_train9_internal_duplicates": 150,
+  "maze_test9_in_train9": 41,
+  "prefix32_n": 10000,
+  "prefix32_internal_duplicates": 0,
+  "prefix32_heldout_in_train_split": 0
+ },
+ "official": {
+  "mazes": {
+   "epoch": 42,
+   "params": 783504,
+   "same_size_first100": {
+    "30": 100,
+    "60": 100
+   },
+   "unseen_first8_as_E1": {
+    "30": 0,
+    "60": 2,
+    "100": 5,
+    "150": 7,
+    "200": 8,
+    "300": 8,
+    "400": 8,
+    "500": 8
+   },
+   "unseen_first100": {
+    "30": 5,
+    "60": 23,
+    "100": 59,
+    "150": 78,
+    "200": 97,
+    "300": 100,
+    "400": 100,
+    "500": 100
+   },
+   "latency_unseen_batch8": [
+    {
+     "iters": 60,
+     "batch": 8,
+     "median_ms": 526.3327069999946,
+     "all_ms": [
+      527.3570119999818,
+      526.3327069999946,
+      531.7250800000011,
+      525.0834349999991,
+      523.4050299999922
+     ],
+     "peak_increment_MiB": 143.025390625
+    },
+    {
+     "iters": 300,
+     "batch": 8,
+     "median_ms": 2642.133086000001,
+     "all_ms": [
+      2638.444364999998,
+      2638.8990699999795,
+      2652.212067999983,
+      2642.133086000001,
+      2650.341648000051
+     ],
+     "peak_increment_MiB": 218.962890625
+    }
+   ]
+  },
+  "prefix_sums": {
+   "epoch": 5,
+   "params": 3123600,
+   "same_size_first100": {
+    "30": 100,
+    "60": 100
+   },
+   "unseen_first8_as_E1": {
+    "30": 0,
+    "60": 0,
+    "100": 0,
+    "150": 0,
+    "200": 4,
+    "300": 8,
+    "500": 8,
+    "1000": 8
+   },
+   "unseen_first100": {
+    "30": 0,
+    "60": 0,
+    "100": 3,
+    "150": 6,
+    "200": 41,
+    "300": 100,
+    "500": 100,
+    "1000": 100
+   },
+   "latency_unseen_batch8": [
+    {
+     "iters": 60,
+     "batch": 8,
+     "median_ms": 356.7922980000162,
+     "all_ms": [
+      361.14887899998394,
+      355.7420949999823,
+      353.35993000001054,
+      357.8925360000085,
+      356.7922980000162
+     ],
+     "peak_increment_MiB": 40.29345703125
+    },
+    {
+     "iters": 500,
+     "batch": 8,
+     "median_ms": 2957.7048880000234,
+     "all_ms": [
+      2957.7048880000234,
+      2954.0907630000106,
+      2959.2052209999906,
+      2960.0791159999744,
+      2955.417075000014
+     ],
+     "peak_increment_MiB": 53.17529296875
+    }
+   ]
+  }
+ }
+}

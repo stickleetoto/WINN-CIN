@@ -1,0 +1,11 @@
+test_one_step_matches_phase2_with_signed_content (test_dynamics.DynamicsTests.test_one_step_matches_phase2_with_signed_content) ... ok
+test_checkpoint_resume_matches_uninterrupted_cpu_updates (test_pilot.PilotTests.test_checkpoint_resume_matches_uninterrupted_cpu_updates) ... ok
+test_cross_split_duplicate_is_detected (test_tasks.TaskTests.test_cross_split_duplicate_is_detected) ... ok
+test_maze_returns_full_path_and_leaves_branch_empty (test_tasks.TaskTests.test_maze_returns_full_path_and_leaves_branch_empty) ... ok
+test_one_wrong_bit_fails_whole_instance (test_tasks.TaskTests.test_one_wrong_bit_fails_whole_instance) ... ok
+test_prefix_outputs_every_bit (test_tasks.TaskTests.test_prefix_outputs_every_bit) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 37.380s
+
+OK

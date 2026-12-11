@@ -6,20 +6,20 @@
 
 ## 검수용 checkout
 
-이 서버의 독립 검수 경로는 `C:\Users\stick\.codex\worktrees\winn-cin-phase3-review\WINN-CIN`이다. 개발 checkout은 `E:\인공지능 개발\WINN-CIN`이다. 검수 경로에서 아래 명령으로 코드·결과와 인계 문서의 차이를 구분한다.
+이 서버의 독립 검수 경로는 별도 worktree(`<review-worktree>`)이고, 개발 checkout은 `<dev-checkout>`이다. 검수 경로에서 아래 명령으로 코드·결과와 인계 문서의 차이를 구분한다.
 
 ```bash
 git status --short --branch
 git rev-parse HEAD
 git diff --name-only b9f4236dff8f2be9d13623b424bd1271a228e98c HEAD
 git diff --exit-code 12446a49ad065e557160eee0017e4e3a82d87243 HEAD -- reference/ research/ history/ SHA256SUMS.txt
-python3 benchmarks/verify_handoff.py --archive '/mnt/d/영상/WINN_CIN_3060_Phase3_Rev2_Handoff.zip'
+python3 benchmarks/verify_handoff.py --archive '<handoff-dir>/WINN_CIN_3060_Phase3_Rev2_Handoff.zip'
 ```
 
 깨끗한 검수 worktree에서는 원격에 제외한 안쪽 ZIP이 없어 local_originals가 84다. 외부 인계 ZIP을 지정하면 zip_originals=85, inner_files=64여야 한다. 기존 서버의 격리 환경을 이용해 검수 checkout의 테스트를 실행할 수 있다. 아래 명령은 WSL에서 검수 루트를 현재 디렉터리로 둔다.
 
 ```bash
-dev='/mnt/e/인공지능 개발/WINN-CIN'
+dev='<dev-checkout-wsl-path>'
 PYTHONDONTWRITEBYTECODE=1 XLA_PYTHON_CLIENT_PREALLOCATE=false JAX_DEFAULT_MATMUL_PRECISION=highest \
   "$dev/.venv-wsl/bin/python" -m unittest discover -s tests -v
 ```
